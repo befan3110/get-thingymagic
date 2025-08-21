@@ -1,0 +1,21 @@
+<html>
+<head>
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='main.css') }}">
+</head>
+<body>
+    <div class="App">
+        <header class="App-header">
+            <p>
+                Test page for fibonacci numbers
+            </p>
+            <p class="small">
+                insert your fibonacci number in search bar
+                your fibonacci indexnumber is {{ fibonacci }}
+                the relative fibonacci for that index is {{ fibo_num }}
+            </p>
+        </header>
+    </div>
+</body>
+
+</html>
